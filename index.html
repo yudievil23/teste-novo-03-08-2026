@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestão | Visual Inventory</title>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="root"></div>
+
+    <div class="app-container">
+
+        <!-- 1. SPLASH SCREEN -->
+        <div id="splash-screen">
+
+          <div class="particles-bg" id="particles-container">
+            <div class="particle" style="top: 50%; left: 50%; --tx: -120px; --ty: -80px;"></div>
+            <div class="particle" style="top: 50%; left: 50%; --tx: 140px; --ty: -100px;"></div>
+            <div class="particle" style="top: 50%; left: 50%; --tx: -90px; --ty: 110px;"></div>
+            <div class="particle" style="top: 50%; left: 50%; --tx: 110px; --ty: 90px;"></div>
+            <div class="particle" style="top: 50%; left: 50%; --tx: 0px; --ty: -150px;"></div>
+            <div class="particle" style="top: 50%; left: 50%; --tx: 160px; --ty: 0px;"></div>
+          </div>
+
+          <div class="splash-content">
+            <svg class="logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Structural wireframe vector lines -->
+              <path class="line-draw" d="M10 50 L50 15 L90 50 L50 85 Z" stroke="#9E9E9E" stroke-width="1" opacity="0.4"/>
+              <path class="line-draw" d="M50 15 V85" stroke="#9E9E9E" stroke-width="1" opacity="0.3"/>
+              <path class="line-draw" d="M10 50 H90" stroke="#9E9E9E" stroke-width="1" opacity="0.3"/>
+
+              <!-- Tech circuits internal block -->
+              <circle class="circuit-glow" cx="50" cy="50" r="10" fill="#0D47A1"/>
+
+              <!-- House/Construction Icon Left Segment (Blue) -->
+              <path class="structure-block" d="M20 48 L50 22 V78 L20 54 Z" fill="#0D47A1"/>
+
+              <!-- House/Construction Icon Right Segment (Orange) -->
+              <path class="structure-block-right glow-orange" d="M80 48 L50 22 V78 L80 54 Z" fill="#FF6D00"/>
+            </svg>
+
+            <h1 class="brand-title">CONSTRUSOFT</h1>
+            <p class="brand-subtitle">MATERIAIS DE CONSTRUÇÃO ONLINE</p>
+
+            <div class="loading-bar-container">
+              <div class="loading-bar-fill"></div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- 2. LOGIN SCREEN -->
+        <div id="login-screen">
+          <div class="login-card">
+            <div class="login-header">
+              <svg class="login-logo" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20 48 L50 22 V78 L20 54 Z" fill="#0D47A1"/>
+                <path d="M80 48 L50 22 V78 L80 54 Z" fill="#FF6D00"/>
+              </svg>
+              <h2 class="login-title">CONSTRUSOFT</h2>
+            </div>
+
+            <form id="login-form" onsubmit="event.preventDefault();">
+              <div class="form-group">
+                <label for="username">Usuário</label>
+                <input type="text" id="username" autocomplete="off" placeholder="Digite seu usuário">
+              </div>
+
+              <div class="form-group">
+                <label for="password">Senha</label>
+                <input type="password" id="password" placeholder="••••••••">
+              </div>
+
+              <button type="submit" class="btn-submit">Entrar</button>
+            </form>
+          </div>
+        </div>
+
+    </div>
+
+    <script type="text/babel" src="script.js"></script>
+</body>
+</html>
